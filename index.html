@@ -1,0 +1,1507 @@
+﻿```html
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YS Hair Style Studio | Austin Crest, Johor Bahru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0A0B',
+            charcoal: '#121215',
+            surface: '#19191E',
+            gold: {
+              light: '#F6E08B',
+              bright: '#F5D77F',
+              DEFAULT: '#D4AF37',
+              dark: '#9E781E',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans SC"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0A0A0B;
+      color: #F5F3EE;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F6E08B 0%, #F5D77F 50%, #B88E28 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #F6E08B 0%, #D4AF37 55%, #A67E1E 100%);
+    }
+
+    .gold-card {
+      background: linear-gradient(180deg, rgba(25, 25, 30, 0.96) 0%, rgba(14, 14, 17, 0.99) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.24);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .gold-card:hover {
+      border-color: rgba(246, 224, 139, 0.55);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -12px rgba(212, 175, 55, 0.22);
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3A321C;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+  <!-- ==================== CUSTOMER FRONTEND ==================== -->
+  <div id="frontendView">
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2 shrink-0 group" aria-label="YS Hair Style Studio Home">
+          <svg viewBox="0 0 260 220" class="h-14 w-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YS Hair Style Studio Logo">
+            <!-- Classical Serif 'Y' with Left Comb Arm -->
+            <path fill="#F5D77F" d="M34 22 H84 V30 H72 L95 77 L113 30 H101 V22 H136 V30 H126 L99 97 V136 H112 V144 H68 V136 H81 V97 L51 30 H34 Z" />
+            <!-- Comb Teeth Carved Along Left Arm -->
+            <rect x="63" y="38" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 63 38)" />
+            <rect x="65" y="43" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 65 43)" />
+            <rect x="67" y="48" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 67 48)" />
+            <rect x="69" y="53" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 69 53)" />
+            <rect x="71" y="58" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 71 58)" />
+            <rect x="73" y="63" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 73 63)" />
+            <rect x="75" y="68" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 75 68)" />
+            <rect x="77" y="73" width="12" height="2.3" fill="#0A0A0B" transform="rotate(-24 77 73)" />
+            <!-- Curved Serif 'S' -->
+            <path fill="#D4AF37" d="M189 22 C164 22 146 34 146 53 C146 72 162 81 182 88 C201 94 209 102 209 115 C209 128 197 137 180 137 C165 137 153 129 148 116 C146 123 141 130 133 135 C127 139 120 142 114 143 C124 146 135 144 143 138 L146 144 H153 L154 136 C162 142 172 145 184 145 C210 145 227 130 227 109 C227 89 212 79 190 71 C172 65 164 58 164 47 C164 36 174 29 189 29 C203 29 212 36 216 48 L223 46 L221 24 H214 L212 29 C205 24 197 22 189 22 Z" />
+            <!-- Feminine Side-Profile Silhouette & Flowing Hair Between 'Y' and 'S' -->
+            <path fill="#F5D77F" d="M126 42 C116 52 111 67 113 80 C110 85 105 90 103 93 C102 95 105 96 108 97 C107 100 106 102 108 104 C107 106 107 108 109 110 C108 114 109 118 115 119 C121 120 124 124 123 132 C131 128 137 119 138 107 C139 95 132 85 129 74 C126 63 130 51 137 43 C133 42 129 41 126 42 Z" />
+            <!-- Brand Typography -->
+            <text x="130" y="178" text-anchor="middle" fill="#F5D77F" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="5">HAIR STYLE</text>
+            <text x="130" y="203" text-anchor="middle" fill="#D4AF37" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="7">STUDIO</text>
+          </svg>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-neutral-300">
+          <a href="#about" class="hover:text-gold-light transition" data-i18n="nav_about">品牌故事</a>
+          <a href="#promos" class="hover:text-gold-light transition" data-i18n="nav_promos">限时促销</a>
+          <a href="#services" class="hover:text-gold-light transition" data-i18n="nav_services">服务与价目</a>
+          <a href="#products" class="hover:text-gold-light transition" data-i18n="nav_products">沙龙护理品</a>
+          <a href="#portfolio" class="hover:text-gold-light transition" data-i18n="nav_portfolio">客户作品</a>
+          <a href="#booking" class="hover:text-gold-light transition" data-i18n="nav_booking">联系与预约</a>
+        </nav>
+
+        <!-- Bilingual Toggle + Book Now + Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="langToggleBtn" type="button" onclick="toggleLanguage()" class="px-2.5 sm:px-3 py-1.5 rounded-full border border-gold/40 bg-surface text-xs font-semibold tracking-wider text-gold-light hover:bg-gold/15 transition flex items-center gap-1" aria-label="Switch Language">
+            <span id="langBadgeZh" class="px-2 py-0.5 rounded-full bg-gold text-obsidian">中文</span>
+            <span id="langBadgeEn" class="px-2 py-0.5 rounded-full text-neutral-300">EN</span>
+          </button>
+
+          <a href="#booking" class="gold-gradient-bg text-obsidian font-semibold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 rounded-full shadow-lg shadow-gold/20 hover:opacity-95 transition flex items-center gap-1.5 shrink-0">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span data-i18n="btn_book_now">立即预约</span>
+          </a>
+
+          <button type="button" onclick="document.getElementById('mobileNav').classList.toggle('hidden')" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-gold/25 text-gold-light">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileNav" class="hidden lg:hidden bg-charcoal border-t border-gold/15 px-6 py-4 space-y-3 text-sm">
+        <a href="#about" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_about">品牌故事</a>
+        <a href="#promos" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_promos">限时促销</a>
+        <a href="#services" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_services">服务与价目</a>
+        <a href="#products" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_products">沙龙护理品</a>
+        <a href="#portfolio" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_portfolio">客户作品</a>
+        <a href="#booking" onclick="this.parentElement.classList.add('hidden')" class="block py-1.5 text-neutral-200 hover:text-gold" data-i18n="nav_booking">联系与预约</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="relative overflow-hidden pt-10 pb-16 lg:py-24 border-b border-gold/15">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(212,175,55,0.14),transparent_55%)] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-gold/30 text-xs text-gold-light">
+              <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+              <span id="heroLocationBadge">Austin Crest, Johor Bahru · 11:00 AM - 8:00 PM</span>
+            </div>
+
+            <h1 id="heroTitleDisplay" class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+              雕琢专属你的高定发艺美学
+            </h1>
+
+            <p id="heroSubtitleDisplay" class="text-neutral-300 text-sm sm:text-lg leading-relaxed max-w-2xl">
+              坐落于新山 Austin Crest 的现代奢华美发空间。我们专注于质感剪裁、日韩气垫烫、高级雾感手刷染与深层头皮焕活护理，为每一位顾客量身定制显白、易打理的理想发型。
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+              <a href="#booking" class="gold-gradient-bg text-obsidian font-bold px-7 py-4 rounded-full text-center shadow-xl shadow-gold/20 hover:opacity-95 transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span data-i18n="hero_cta_wa">立即 WhatsApp 预约</span>
+              </a>
+              <a href="#portfolio" class="px-7 py-4 rounded-full border border-gold/40 bg-surface/80 text-gold-light font-semibold text-center hover:bg-gold/10 transition text-sm sm:text-base" data-i18n="hero_cta_work">
+                查看客户真实作品 →
+              </a>
+            </div>
+
+            <!-- Symmetric 2-Column Info Bar -->
+            <div class="grid grid-cols-2 gap-4 sm:gap-6 pt-6 border-t border-gold/15 max-w-xl">
+              <div class="text-center sm:text-left">
+                <p id="heroHoursStat" class="font-serif text-lg sm:text-2xl font-bold text-gold-light">11:00 AM - 8:00 PM</p>
+                <p class="text-xs text-neutral-400 mt-1" data-i18n="stat_hours_label">每日营业时间</p>
+              </div>
+              <div class="text-center sm:text-left border-l border-gold/15 pl-4 sm:pl-6">
+                <p id="heroAreaStat" class="font-serif text-lg sm:text-2xl font-bold text-gold-light">Austin Crest</p>
+                <p class="text-xs text-neutral-400 mt-1" data-i18n="stat_area_label">新山旗舰门店</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Brand Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="gold-card rounded-3xl p-7 sm:p-10 text-center relative overflow-hidden">
+              <div class="absolute -top-24 -right-24 w-48 h-48 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+              <svg viewBox="0 0 260 220" class="w-52 sm:w-64 mx-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YS Hair Style Studio Showcase Logo">
+                <path fill="#F5D77F" d="M34 22 H84 V30 H72 L95 77 L113 30 H101 V22 H136 V30 H126 L99 97 V136 H112 V144 H68 V136 H81 V97 L51 30 H34 Z" />
+                <rect x="63" y="38" width="12" height="2.3" fill="#141418" transform="rotate(-24 63 38)" />
+                <rect x="65" y="43" width="12" height="2.3" fill="#141418" transform="rotate(-24 65 43)" />
+                <rect x="67" y="48" width="12" height="2.3" fill="#141418" transform="rotate(-24 67 48)" />
+                <rect x="69" y="53" width="12" height="2.3" fill="#141418" transform="rotate(-24 69 53)" />
+                <rect x="71" y="58" width="12" height="2.3" fill="#141418" transform="rotate(-24 71 58)" />
+                <rect x="73" y="63" width="12" height="2.3" fill="#141418" transform="rotate(-24 73 63)" />
+                <rect x="75" y="68" width="12" height="2.3" fill="#141418" transform="rotate(-24 75 68)" />
+                <rect x="77" y="73" width="12" height="2.3" fill="#141418" transform="rotate(-24 77 73)" />
+                <path fill="#D4AF37" d="M189 22 C164 22 146 34 146 53 C146 72 162 81 182 88 C201 94 209 102 209 115 C209 128 197 137 180 137 C165 137 153 129 148 116 C146 123 141 130 133 135 C127 139 120 142 114 143 C124 146 135 144 143 138 L146 144 H153 L154 136 C162 142 172 145 184 145 C210 145 227 130 227 109 C227 89 212 79 190 71 C172 65 164 58 164 47 C164 36 174 29 189 29 C203 29 212 36 216 48 L223 46 L221 24 H214 L212 29 C205 24 197 22 189 22 Z" />
+                <path fill="#F5D77F" d="M126 42 C116 52 111 67 113 80 C110 85 105 90 103 93 C102 95 105 96 108 97 C107 100 106 102 108 104 C107 106 107 108 109 110 C108 114 109 118 115 119 C121 120 124 124 123 132 C131 128 137 119 138 107 C139 95 132 85 129 74 C126 63 130 51 137 43 C133 42 129 41 126 42 Z" />
+                <text x="130" y="178" text-anchor="middle" fill="#F5D77F" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="5">HAIR STYLE</text>
+                <text x="130" y="203" text-anchor="middle" fill="#D4AF37" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="7">STUDIO</text>
+              </svg>
+
+              <div class="mt-5 pt-5 border-t border-gold/15 text-left space-y-2.5 text-xs sm:text-sm text-neutral-300">
+                <p class="flex items-start gap-2.5">
+                  <span class="text-gold mt-0.5">📍</span>
+                  <span id="heroAddressCard">08-01, Jalan Jaya Putra 7/2, Bandar Jaya Putra, Austin Crest, 81100 Johor Bahru, Johor Darul Ta'zim</span>
+                </p>
+                <p class="flex items-center gap-2.5">
+                  <span class="text-gold">📞</span>
+                  <span id="heroPhoneCard" class="font-semibold text-gold-light">016-525 6432</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Brand Story Section (Two-Column with Editable Image & Story) -->
+    <section id="about" class="py-16 sm:py-20 bg-charcoal/60 border-b border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Brand Story Visual Photo -->
+          <div class="lg:col-span-6">
+            <div class="gold-card rounded-3xl overflow-hidden relative">
+              <img id="brandStoryImgDisplay" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80" alt="YS Hair Style Studio" onerror="handleImageFallback(this, 'YS Hair Style Studio')" class="w-full h-72 sm:h-96 object-cover" />
+              <div class="px-5 py-3.5 bg-obsidian/90 border-t border-gold/15 flex items-center justify-between text-xs text-neutral-300">
+                <span class="text-gold-light font-semibold">YS Hair Style Studio · Austin Crest</span>
+                <span data-i18n="about_badge_craft">Bespoke Hair Artistry</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Story Text -->
+          <div class="lg:col-span-6 space-y-5">
+            <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold" data-i18n="about_kicker">BRAND STORY</p>
+            <h2 id="brandStoryTitleDisplay" class="font-serif text-3xl sm:text-4xl font-bold text-white">关于 YS Hair Style Studio</h2>
+            <div class="w-16 h-0.5 bg-gold/60"></div>
+            <p id="brandStoryBodyDisplay" class="text-neutral-300 text-sm sm:text-base leading-relaxed whitespace-pre-line">
+              YS Hair Style Studio 创立于新山 Austin Crest，秉持“以发质健康为本，以轮廓美学为魂”的沙龙理念。我们深信，真正高级的发型不仅在刚走出沙龙的那一刻惊艳，更能在日常洗吹后依然保持轻盈蓬松与自然光泽。
+
+              从一对一头皮与发质诊断，到精细的剪裁层次与色彩调配，YS 团队致力于为每位顾客打造专属的自信形象。
+            </p>
+            <div class="pt-2">
+              <a href="#booking" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-gold/40 bg-surface text-xs sm:text-sm font-semibold text-gold-light hover:bg-gold hover:text-obsidian transition">
+                <span data-i18n="about_cta">预约专属造型顾问 →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Promotions Section (3 Cards with Top Banner Images) -->
+    <section id="promos" class="py-16 sm:py-20 border-b border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-2">EXCLUSIVE PROMOTIONS</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white" data-i18n="promo_heading">限时尊享促销活动</h2>
+          <p class="text-neutral-400 text-sm mt-2" data-i18n="promo_subheading">点击直接锁定线上专属优惠，跳转 WhatsApp 确认预约</p>
+        </div>
+
+        <div id="promoGrid" class="grid md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 3. Services & Pricing Section -->
+    <section id="services" class="py-16 sm:py-20 bg-charcoal/50 border-b border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-2">SERVICES & PRICING</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white" data-i18n="services_heading">专业服务与透明价目</h2>
+          <p class="text-neutral-400 text-sm mt-2" data-i18n="services_subheading">所有项目均包含专业发质评估与造型建议，实际价格视发长与发量微调</p>
+        </div>
+
+        <div id="serviceTabs" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+        <div id="servicesGrid" class="grid md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- 4. Salon Hair Care Products Section -->
+    <section id="products" class="py-16 sm:py-20 border-b border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-2">SALON HOME CARE</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white" data-i18n="products_heading">沙龙严选居家护发产品</h2>
+          <p class="text-neutral-400 text-sm mt-2" data-i18n="products_subheading">延续沙龙级顺滑与锁色效果，支持到店选购或 WhatsApp 预留</p>
+        </div>
+
+        <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 5. Client Portfolio Section -->
+    <section id="portfolio" class="py-16 sm:py-20 bg-charcoal/50 border-b border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-2">CLIENT PORTFOLIO</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white" data-i18n="portfolio_heading">客户真实造型作品集</h2>
+          <p class="text-neutral-400 text-sm mt-2" data-i18n="portfolio_subheading">浏览往期顾客实拍效果，点击喜欢的发型即可一键预约同款</p>
+        </div>
+
+        <div id="portfolioFilters" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+        <div id="portfolioGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 6. Booking & Location Section -->
+    <section id="booking" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Store Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-2">VISIT OUR STUDIO</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white" data-i18n="contact_heading">门店地址与营业资讯</h2>
+            </div>
+
+            <div class="gold-card rounded-2xl p-6 space-y-5">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gold font-semibold mb-1" data-i18n="label_address">门店地址</p>
+                <p id="contactAddressText" class="text-sm text-neutral-200 leading-relaxed">
+                  08-01, Jalan Jaya Putra 7/2, Bandar Jaya Putra, Austin Crest, 81100 Johor Bahru, Johor Darul Ta'zim
+                </p>
+                <div class="flex flex-wrap gap-2.5 mt-3">
+                  <a id="googleMapsLink" href="https://www.google.com/maps/search/?api=1&query=08-01%2C+Jalan+Jaya+Putra+7%2F2%2C+Bandar+Jaya+Putra%2C+Austin+Crest%2C+81100+Johor+Bahru" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-lg bg-gold/15 border border-gold/30 text-xs text-gold-light hover:bg-gold/25 transition">
+                    📍 Google Maps 导航
+                  </a>
+                  <button type="button" onclick="copyStudioAddress()" class="px-3.5 py-1.5 rounded-lg bg-surface border border-neutral-700 text-xs text-neutral-300 hover:text-white transition" data-i18n="btn_copy_addr">
+                    复制地址
+                  </button>
+                </div>
+              </div>
+
+              <div class="border-t border-gold/15 pt-4">
+                <p class="text-xs uppercase tracking-wider text-gold font-semibold mb-1" data-i18n="label_phone">预约热线 / WhatsApp</p>
+                <a id="contactPhoneLink" href="tel:+60165256432" class="text-lg font-bold text-white hover:text-gold-light transition">016-525 6432</a>
+              </div>
+
+              <div class="border-t border-gold/15 pt-4">
+                <p class="text-xs uppercase tracking-wider text-gold font-semibold mb-1" data-i18n="label_hours">营业时间</p>
+                <p id="contactHoursText" class="text-sm text-neutral-200 font-medium">11:00 AM - 8:00 PM (每日营业)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp Booking Form -->
+          <div class="lg:col-span-7">
+            <div class="gold-card rounded-3xl p-6 sm:p-10">
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2" data-i18n="form_title">在线快速预约</h3>
+              <p class="text-sm text-neutral-400 mb-6" data-i18n="form_subtitle">填写以下信息，系统将自动生成预约单并跳转至店长 WhatsApp 确认时段</p>
+
+              <form onsubmit="submitWhatsAppBooking(event)" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_name">您的称呼 *</label>
+                    <input id="bkName" type="text" required placeholder="例如：Ms. Lim / 陈小姐" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_phone">联系电话 *</label>
+                    <input id="bkPhone" type="tel" required placeholder="01X-XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_service">预约服务项目 *</label>
+                    <select id="bkService" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none"></select>
+                  </div>
+                  <div>
+                    <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_date">期望日期 *</label>
+                    <input id="bkDate" type="date" required class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_time">期望时段 (11:00 AM - 8:00 PM)</label>
+                  <select id="bkTime" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none">
+                    <option value="11:00 AM">11:00 AM</option>
+                    <option value="12:30 PM">12:30 PM</option>
+                    <option value="2:00 PM">2:00 PM</option>
+                    <option value="3:30 PM">3:30 PM</option>
+                    <option value="5:00 PM">5:00 PM</option>
+                    <option value="6:30 PM">6:30 PM</option>
+                    <option value="7:30 PM">7:30 PM</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs text-neutral-300 mb-1.5" data-i18n="field_notes">备注 / 心仪同款发型或促销</label>
+                  <textarea id="bkNotes" rows="3" placeholder="例如：想预约同款法式雾感棕、新客首单优惠..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full gold-gradient-bg text-obsidian font-bold py-4 rounded-xl shadow-lg shadow-gold/20 hover:opacity-95 transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  <span id="submitWaLabel" data-i18n="btn_submit_wa">发送预约至 WhatsApp (016-525 6432)</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal border-t border-gold/15 pt-12 pb-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-neutral-800">
+          <div>
+            <p class="font-serif text-xl font-bold gold-gradient-text">YS Hair Style Studio</p>
+            <p id="footerAddress" class="text-xs text-neutral-400 mt-2 leading-relaxed">
+              08-01, Jalan Jaya Putra 7/2, Bandar Jaya Putra, Austin Crest, 81100 Johor Bahru, Johor Darul Ta'zim
+            </p>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-wider text-gold font-semibold mb-2" data-i18n="footer_hours_title">营业时间</p>
+            <p id="footerHours" class="text-sm text-neutral-300">11:00 AM - 8:00 PM</p>
+            <p class="text-xs text-neutral-400 mt-1">Tel / WhatsApp: <span id="footerPhone">016-525 6432</span></p>
+          </div>
+          <div class="md:text-right flex flex-col md:items-end justify-between">
+            <div class="flex gap-4 text-xs text-neutral-400">
+              <a href="#about" class="hover:text-gold" data-i18n="nav_about">品牌故事</a>
+              <a href="#services" class="hover:text-gold" data-i18n="nav_services">服务价目</a>
+              <a href="#portfolio" class="hover:text-gold" data-i18n="nav_portfolio">客户作品</a>
+            </div>
+            <!-- Isolated Staff Portal Trigger -->
+            <button type="button" onclick="openAdminLoginModal()" class="mt-4 inline-flex items-center gap-1.5 text-xs text-neutral-400 hover:text-gold-light transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+              <span>Staff Portal / 员工后台</span>
+            </button>
+          </div>
+        </div>
+        <p class="text-center text-xs text-neutral-500 pt-6">© <span id="yearNow"></span> YS Hair Style Studio. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="floatingWaBtn" href="https://wa.me/60165256432" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center hover:scale-105 transition">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    </a>
+  </div>
+
+  <!-- Portfolio Lightbox Modal -->
+  <div id="workModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="gold-card max-w-xl w-full rounded-3xl overflow-hidden relative">
+      <button type="button" onclick="closeWorkModal()" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/75 text-white flex items-center justify-center hover:bg-gold hover:text-obsidian transition">✕</button>
+      <img id="modalWorkImg" src="" alt="" onerror="handleImageFallback(this, 'Client Look')" class="w-full h-72 sm:h-80 object-cover" />
+      <div class="p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span id="modalWorkCat" class="text-xs px-3 py-1 rounded-full bg-gold/15 text-gold-light border border-gold/30"></span>
+          <span id="modalWorkPrice" class="font-bold text-gold-light"></span>
+        </div>
+        <h3 id="modalWorkTitle" class="font-serif text-2xl font-bold text-white"></h3>
+        <p id="modalWorkDesc" class="text-sm text-neutral-300"></p>
+        <button id="modalBookStyleBtn" type="button" class="w-full mt-2 gold-gradient-bg text-obsidian font-bold py-3 rounded-xl text-sm hover:opacity-95 transition">
+          预约此同款造型 →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="gold-card max-w-sm w-full rounded-3xl p-7 space-y-5 relative">
+      <button type="button" onclick="closeAdminLoginModal()" aria-label="Close Login" class="absolute top-4 right-4 text-neutral-400 hover:text-white">✕</button>
+      <div class="text-center">
+        <div class="w-12 h-12 rounded-full bg-gold/15 border border-gold/30 text-gold flex items-center justify-center mx-auto mb-3">🔒</div>
+        <h3 class="font-serif text-2xl font-bold text-white">员工管理后台登录</h3>
+        <p class="text-xs text-neutral-400 mt-1">仅限 YS Hair Style Studio 授权人员进入</p>
+      </div>
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <input id="adminPasswordInput" type="password" required placeholder="请输入后台管理密码" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-neutral-700 text-sm text-white focus:border-gold focus:outline-none" />
+          <p id="loginErrorMsg" class="hidden text-xs text-red-400 mt-1.5">密码错误，请重试（默认密码：ys8888）</p>
+        </div>
+        <button type="submit" class="w-full gold-gradient-bg text-obsidian font-bold py-3 rounded-xl text-sm">验证并进入后台</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== ISOLATED ADMIN BACKEND ==================== -->
+  <div id="adminDashboardView" class="hidden min-h-screen bg-obsidian text-neutral-100">
+    <header class="bg-charcoal border-b border-gold/25 sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <span class="px-2.5 py-1 rounded bg-gold text-obsidian text-xs font-bold">ADMIN</span>
+          <h1 class="font-serif text-base sm:text-xl font-bold text-white truncate">YS Hair Style Studio 独立管理后台</h1>
+        </div>
+        <button type="button" onclick="exitAdminToFrontend()" class="px-3.5 py-2 rounded-lg border border-gold/40 text-xs sm:text-sm text-gold-light hover:bg-gold/10 transition shrink-0">
+          ← 返回客户前台
+        </button>
+      </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <!-- Admin Tab Navigation -->
+      <div class="flex flex-wrap gap-2 mb-8 border-b border-neutral-800 pb-4">
+        <button type="button" onclick="switchAdminTab('brand')" id="tabBtn-brand" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-gold text-obsidian">
+          1. 品牌故事与门店信息
+        </button>
+        <button type="button" onclick="switchAdminTab('services')" id="tabBtn-services" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-neutral-300 hover:text-white">
+          2. 服务项目与价格
+        </button>
+        <button type="button" onclick="switchAdminTab('products')" id="tabBtn-products" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-neutral-300 hover:text-white">
+          3. 护发产品管理
+        </button>
+        <button type="button" onclick="switchAdminTab('portfolio')" id="tabBtn-portfolio" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-neutral-300 hover:text-white">
+          4. 客户作品上传
+        </button>
+        <button type="button" onclick="switchAdminTab('promos')" id="tabBtn-promos" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-neutral-300 hover:text-white">
+          5. 促销活动 & 密码安全
+        </button>
+      </div>
+
+      <!-- TAB 1: BRAND STORY & STORE INFO -->
+      <div id="adminTab-brand" class="admin-tab-panel space-y-6">
+        <div class="gold-card rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-2xl font-bold text-gold-light mb-1">随时修改品牌故事、配图与门店基础信息</h2>
+          <p class="text-xs text-neutral-400 mb-6">保存后客户前台（中英文版）将立即同步更新。</p>
+
+          <form onsubmit="saveBrandSettings(event)" class="space-y-6">
+            <!-- Brand Story Image Editor -->
+            <div class="bg-obsidian/75 p-5 rounded-2xl border border-neutral-800 space-y-4">
+              <h3 class="text-sm font-bold text-gold-light">品牌故事配图设置（支持上传本地图片或输入图片网址）</h3>
+              <div class="grid md:grid-cols-12 gap-5 items-center">
+                <div class="md:col-span-4">
+                  <img id="adminBrandPreviewImg" src="" alt="Brand Preview" onerror="handleImageFallback(this, 'Brand Story')" class="w-full h-40 object-cover rounded-xl border border-gold/25" />
+                </div>
+                <div class="md:col-span-8 space-y-3">
+                  <div>
+                    <label class="block text-xs text-neutral-400 mb-1">从设备上传新图片</label>
+                    <input id="editStoryImgFile" type="file" accept="image/*" onchange="handleBrandImageUpload(event)" class="w-full text-xs text-neutral-300 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-gold file:text-obsidian file:font-semibold" />
+                  </div>
+                  <div>
+                    <label class="block text-xs text-neutral-400 mb-1">或填写图片链接 (URL)</label>
+                    <input id="editStoryImgUrl" type="text" oninput="document.getElementById('adminBrandPreviewImg').src = this.value.trim()" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-xs text-white" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <!-- Chinese Brand Content -->
+              <div class="space-y-4 bg-obsidian/70 p-5 rounded-2xl border border-neutral-800">
+                <h3 class="text-sm font-bold text-gold-light">中文版品牌内容</h3>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">首屏主标题 (中文)</label>
+                  <input id="editHeroTitleZh" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">首屏副标语 (中文)</label>
+                  <textarea id="editHeroSubZh" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white"></textarea>
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">品牌故事标题 (中文)</label>
+                  <input id="editStoryTitleZh" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">品牌故事正文 (中文)</label>
+                  <textarea id="editStoryBodyZh" rows="6" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white"></textarea>
+                </div>
+              </div>
+
+              <!-- English Brand Content -->
+              <div class="space-y-4 bg-obsidian/70 p-5 rounded-2xl border border-neutral-800">
+                <h3 class="text-sm font-bold text-gold-light">English Brand Content</h3>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">Hero Headline (EN)</label>
+                  <input id="editHeroTitleEn" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">Hero Subtitle (EN)</label>
+                  <textarea id="editHeroSubEn" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white"></textarea>
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">Brand Story Title (EN)</label>
+                  <input id="editStoryTitleEn" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+                </div>
+                <div>
+                  <label class="block text-xs text-neutral-400 mb-1">Brand Story Body (EN)</label>
+                  <textarea id="editStoryBodyEn" rows="6" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <!-- Store Contact & Hours -->
+            <div class="grid sm:grid-cols-3 gap-4 bg-obsidian/70 p-5 rounded-2xl border border-neutral-800">
+              <div class="sm:col-span-3">
+                <label class="block text-xs text-neutral-400 mb-1">门店完整地址</label>
+                <input id="editStoreAddress" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs text-neutral-400 mb-1">显示电话号码</label>
+                <input id="editStorePhone" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs text-neutral-400 mb-1">WhatsApp 国际格式号码 (纯数字)</label>
+                <input id="editStoreWa" type="text" placeholder="60165256432" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs text-neutral-400 mb-1">营业时间</label>
+                <input id="editStoreHours" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-neutral-700 text-sm text-white" />
+              </div>
+            </div>
+
+            <button type="submit" class="gold-gradient-bg text-obsidian font-bold px-8 py-3 rounded-xl text-sm shadow-lg shadow-gold/20">
+              保存品牌与门店信息
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- TAB 2: SERVICES & PRICING -->
+      <div id="adminTab-services" class="admin-tab-panel hidden space-y-6">
+        <div class="gold-card rounded-2xl p-6">
+          <h3 class="font-serif text-xl font-bold text-gold-light mb-4">+ 添加新美发服务项目</h3>
+          <form onsubmit="addNewService(event)" class="grid sm:grid-cols-2 lg:grid-cols-6 gap-3">
+            <select id="newSrvCat" class="px-3 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white">
+              <option value="cut">剪发造型 / Cut</option>
+              <option value="color">质感染发 / Color</option>
+              <option value="perm">日韩烫发 / Perm</option>
+              <option value="care">头皮护理 / Treatment</option>
+            </select>
+            <input id="newSrvNameZh" type="text" required placeholder="项目中文名" class="px-3 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newSrvNameEn" type="text" required placeholder="Service Name (EN)" class="px-3 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newSrvPrice" type="text" required placeholder="价格 (如 RM 88 起)" class="px-3 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newSrvDescZh" type="text" placeholder="简短说明 (中文)" class="px-3 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <button type="submit" class="gold-gradient-bg text-obsidian font-bold py-2.5 rounded-xl text-xs">添加到价目表</button>
+          </form>
+        </div>
+
+        <div class="gold-card rounded-2xl p-6 overflow-x-auto">
+          <h3 class="font-serif text-xl font-bold text-white mb-4">现有服务价目列表（可直接修改价格或删除）</h3>
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-neutral-800 text-neutral-400">
+                <th class="py-3 px-2">分类</th>
+                <th class="py-3 px-2">中文名称</th>
+                <th class="py-3 px-2">英文名称</th>
+                <th class="py-3 px-2">当前价格</th>
+                <th class="py-3 px-2 text-right">操作</th>
+              </tr>
+            </thead>
+            <tbody id="adminServicesTableBody" class="divide-y divide-neutral-800/70"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 3: RETAIL PRODUCTS -->
+      <div id="adminTab-products" class="admin-tab-panel hidden space-y-6">
+        <div class="gold-card rounded-2xl p-6">
+          <h3 class="font-serif text-xl font-bold text-gold-light mb-4">+ 添加新护发产品</h3>
+          <form onsubmit="addNewProduct(event)" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <input id="newProdNameZh" type="text" required placeholder="产品中文名称" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newProdNameEn" type="text" required placeholder="Product Name (EN)" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newProdPrice" type="text" required placeholder="售价 (如 RM 128)" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newProdDescZh" type="text" required placeholder="功效简介 (中文)" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newProdDescEn" type="text" required placeholder="Description (EN)" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <input id="newProdImgUrl" type="text" placeholder="图片链接 (留空使用默认质感图)" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <div class="sm:col-span-2 lg:col-span-3">
+              <button type="submit" class="gold-gradient-bg text-obsidian font-bold px-6 py-2.5 rounded-xl text-xs">上架产品</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="adminProductsList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- TAB 4: PORTFOLIO UPLOAD -->
+      <div id="adminTab-portfolio" class="admin-tab-panel hidden space-y-6">
+        <div class="gold-card rounded-2xl p-6">
+          <h3 class="font-serif text-xl font-bold text-gold-light mb-4">+ 上传新客户作品</h3>
+          <form onsubmit="addNewPortfolioWork(event)" class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-neutral-400 mb-1">作品分类</label>
+              <select id="newWorkCat" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white">
+                <option value="color">质感染发 / Color</option>
+                <option value="perm">日韩烫发 / Perm</option>
+                <option value="cut">剪裁造型 / Cut</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs text-neutral-400 mb-1">参考价格</label>
+              <input id="newWorkPrice" type="text" required placeholder="如 RM 268" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            </div>
+            <div>
+              <label class="block text-xs text-neutral-400 mb-1">作品标题 (中文)</label>
+              <input id="newWorkTitleZh" type="text" required placeholder="如：法式雾感冷茶棕" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            </div>
+            <div>
+              <label class="block text-xs text-neutral-400 mb-1">Work Title (EN)</label>
+              <input id="newWorkTitleEn" type="text" required placeholder="e.g. Parisian Ash Tea Brown" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs text-neutral-400 mb-1">从手机/电脑选择实拍照片 *</label>
+              <input id="newWorkFile" type="file" accept="image/*" required class="w-full text-xs text-neutral-300 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-gold file:text-obsidian file:font-semibold" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs text-neutral-400 mb-1">设计师说明 (中文)</label>
+              <input id="newWorkDescZh" type="text" placeholder="显白不挑肤色，无需漂发即可呈现通透雾感" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            </div>
+            <div class="sm:col-span-2">
+              <button type="submit" class="gold-gradient-bg text-obsidian font-bold px-8 py-3 rounded-xl text-xs">发布到作品集</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="adminPortfolioList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- TAB 5: PROMOTIONS & PASSWORD -->
+      <div id="adminTab-promos" class="admin-tab-panel hidden space-y-6">
+        <div class="gold-card rounded-2xl p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="font-serif text-xl font-bold text-gold-light">编辑促销活动内容与海报图片</h3>
+            <button type="button" onclick="resetDefaultState()" class="px-4 py-2 rounded-xl bg-surface border border-red-500/40 text-red-300 text-xs hover:bg-red-500/15 transition">
+              恢复出厂默认数据
+            </button>
+          </div>
+          <div id="adminPromosEditor" class="grid md:grid-cols-3 gap-5"></div>
+          <button type="button" onclick="savePromosChanges()" class="gold-gradient-bg text-obsidian font-bold px-6 py-2.5 rounded-xl text-xs">保存促销活动</button>
+        </div>
+
+        <div class="gold-card rounded-2xl p-6 max-w-md space-y-4">
+          <h3 class="font-serif text-xl font-bold text-white">修改员工后台密码</h3>
+          <form onsubmit="changeAdminPassword(event)" class="space-y-3">
+            <input id="newAdminPwd" type="password" required minlength="4" placeholder="输入新密码（至少4位）" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-neutral-700 text-xs text-white" />
+            <button type="submit" class="px-6 py-2.5 rounded-xl bg-surface border border-gold/40 text-gold-light text-xs font-semibold hover:bg-gold/15">更新登录密码</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-gold text-obsidian font-semibold text-xs sm:text-sm shadow-xl"></div>
+
+  <script>
+    const STORAGE_KEY = 'ys_hair_studio_data_v3';
+    const PWD_STORAGE_KEY = 'ys_hair_studio_admin_pwd';
+
+    const DEFAULT_STATE = {
+      brand: {
+        heroTitleZh: '雕琢专属你的高定发艺美学',
+        heroTitleEn: 'Sculpting Bespoke Luxury Hair Artistry',
+        heroSubZh: '坐落于新山 Austin Crest 的现代奢华美发空间。我们专注于质感剪裁、日韩气垫烫、高级雾感手刷染与深层头皮焕活护理，为每一位顾客量身定制显白、易打理的理想发型。',
+        heroSubEn: 'Located in Austin Crest, Johor Bahru. We specialize in precision hair design, Korean air-cushion perms, dimensional balayage coloring, and rejuvenating scalp therapies tailored to your unique features.',
+        storyTitleZh: '关于 YS Hair Style Studio',
+        storyTitleEn: 'About YS Hair Style Studio',
+        storyBodyZh: 'YS Hair Style Studio 创立于新山 Austin Crest，秉持“以发质健康为本，以轮廓美学为魂”的沙龙理念。我们深信，真正高级的发型不仅在刚走出沙龙的那一刻惊艳，更能在日常洗吹后依然保持轻盈蓬松与自然光泽。\n\n从一对一头皮与发质诊断，到精细的剪裁层次与色彩调配，YS 团队致力于为每位顾客打造专属的自信形象。',
+        storyBodyEn: 'Founded in Austin Crest, Johor Bahru, YS Hair Style Studio is built on the philosophy of healthy hair integrity paired with tailored facial-contour artistry. We believe a truly refined hairstyle should look effortless not only when you leave our chair, but every day after you wash and blow-dry at home.\n\nFrom one-on-one scalp consultations to bespoke color formulation, our stylists craft confidence designed exclusively for you.',
+        storyImg: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80',
+        address: "08-01, Jalan Jaya Putra 7/2, Bandar Jaya Putra, Austin Crest, 81100 Johor Bahru, Johor Darul Ta'zim",
+        phone: '016-525 6432',
+        whatsapp: '60165256432',
+        hours: '11:00 AM - 8:00 PM'
+      },
+      promos: [
+        {
+          id: 'p1',
+          badgeZh: '新客专享',
+          badgeEn: 'NEW CLIENT',
+          titleZh: '首次到店全单 8 折礼遇',
+          titleEn: '20% OFF First Visit Privilege',
+          descZh: '首次预约剪发、染发或烫发项目，立享 8 折优惠并免费赠送头皮检测。',
+          descEn: 'Enjoy 20% off your first cut, color, or perm service plus a complimentary scalp analysis.',
+          priceTag: '20% OFF',
+          img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'p2',
+          badgeZh: '人气套餐',
+          badgeEn: 'BEST SELLER',
+          titleZh: '质感染发 + 深层锁水护理',
+          titleEn: 'Signature Color + Silk Spa',
+          descZh: '包含高定显白染发、发质隔离保护及深层蛋白修护，持久亮泽不毛躁。',
+          descEn: 'Includes custom tone coloring, bond protection, and intensive protein mask for lasting shine.',
+          priceTag: 'RM 238',
+          img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'p3',
+          badgeZh: '闺蜜同行',
+          badgeEn: 'DUO SPECIAL',
+          titleZh: '双人同行护理立减 RM 50',
+          titleEn: 'RM 50 OFF Duo Treatment',
+          descZh: '与闺蜜或家人同行预约任意烫染护理套餐，总账单直接立减 RM 50。',
+          descEn: 'Book any perm or color package together with a friend and enjoy RM 50 instant rebate.',
+          priceTag: '-RM 50',
+          img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80'
+        }
+      ],
+      services: [
+        { id: 's1', cat: 'cut', nameZh: '总监定制设计剪发（含洗吹）', nameEn: 'Director Signature Cut & Blow', price: 'RM 58 - RM 78', descZh: '依据脸型轮廓与发流定制层次感造型', descEn: 'Tailored layering based on face shape & hair growth' },
+        { id: 's2', cat: 'cut', nameZh: '男士商务/韩系纹理剪裁', nameEn: 'Men’s Textured Precision Cut', price: 'RM 45 - RM 58', descZh: '清爽利落两侧修剪与自然蓬松顶区设计', descEn: 'Clean taper and natural top volume styling' },
+        { id: 's3', cat: 'color', nameZh: '高定显白单色质感染发', nameEn: 'Bespoke Gloss Full Color', price: 'RM 168 起', descZh: '无需漂发即可呈现高级冷茶、雾棕与柔光质感', descEn: 'Rich ash-tea and soft brown tones without bleach' },
+        { id: 's4', cat: 'color', nameZh: '法式手刷渐层 / 巴黎画染', nameEn: 'French Balayage & Highlights', price: 'RM 328 起', descZh: '自然过渡线条感，长出黑发也依然高级', descEn: 'Seamless hand-painted dimension with soft regrowth' },
+        { id: 's5', cat: 'perm', nameZh: '韩式气垫慵懒大波浪烫', nameEn: 'Korean Air-Cushion Wave Perm', price: 'RM 268 起', descZh: '自然吹干即现弹性大卷，告别老气小卷', descEn: 'Effortless bouncy waves with simple blow-drying' },
+        { id: 's6', cat: 'perm', nameZh: '摩根发根蓬松烫', nameEn: 'Root Volume Lift Perm', price: 'RM 138 起', descZh: '改善扁塌贴头皮，打造高颅顶视觉效果', descEn: 'Lifts flat roots for natural crown volume' },
+        { id: 's7', cat: 'care', nameZh: '日本 5 步深层角蛋白修护', nameEn: '5-Step Keratin Silk Repair', price: 'RM 158 - RM 218', descZh: '针对漂染受损发质，重塑柔顺光泽与弹性', descEn: 'Deep bond reconstruction for dry or color-treated hair' },
+        { id: 's8', cat: 'care', nameZh: '草本净澈头皮 SPA 疗程', nameEn: 'Botanical Detox Scalp Spa', price: 'RM 128', descZh: '深层清洁毛囊油脂与角质，舒缓敏感并强健发根', descEn: 'Purifies follicles, balances oil, and revitalizes roots' }
+      ],
+      products: [
+        { id: 'pr1', nameZh: 'YS 奢润坚果修护发油 (100ml)', nameEn: 'YS Argan Silk Elixir Oil (100ml)', price: 'RM 98', descZh: '轻盈不油腻，抚平毛躁并抵御吹风机热损伤', descEn: 'Lightweight frizz control & heat protection', img: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80' },
+        { id: 'pr2', nameZh: '氨基酸固色洗发露 (500ml)', nameEn: 'Amino Color-Lock Shampoo (500ml)', price: 'RM 88', descZh: '温和弱酸性配方，延缓染后褪色并保持柔亮', descEn: 'Gentle sulfate-free cleansing to preserve hair color', img: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80' },
+        { id: 'pr3', nameZh: '鱼子酱奢养发膜 (250g)', nameEn: 'Caviar Intensive Hair Mask (250g)', price: 'RM 118', descZh: '居家沙龙级发膜，每周一次深层补水修护', descEn: 'Weekly salon-grade hydration & softness mask', img: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80' },
+        { id: 'pr4', nameZh: '海盐蓬松定型喷雾 (150ml)', nameEn: 'Volume Sea-Salt Styling Mist (150ml)', price: 'RM 68', descZh: '持久支撑发根蓬松度，自然不僵硬', descEn: 'Long-lasting root lift with flexible natural hold', img: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80' }
+      ],
+      portfolio: [
+        { id: 'w1', cat: 'color', titleZh: '法式冷茶雾感棕', titleEn: 'Parisian Ash Tea Brown', price: 'RM 238', descZh: '室内低调温柔，阳光下呈现通透冷茶色泽，极度显白。', descEn: 'Soft neutral ash brown that brightens skin tone effortlessly.', img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80' },
+        { id: 'w2', cat: 'perm', titleZh: '韩系慵懒云朵大波浪', titleEn: 'Korean Cloud Wave Perm', price: 'RM 288', descZh: '搭配八字刘海修饰颧骨线条，日常手绕吹干即可成形。', descEn: 'Soft face-framing waves that hold bounce with easy blow-drying.', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80' },
+        { id: 'w3', cat: 'color', titleZh: '高定光影线条巴黎画染', titleEn: 'Dimensional Luxury Balayage', price: 'RM 368', descZh: '细腻手刷挑染增添发丝立体流动感，告别沉闷单调。', descEn: 'Hand-painted highlights creating seamless movement and depth.', img: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80' },
+        { id: 'w4', cat: 'cut', titleZh: '日系轻盈锁骨层次剪', titleEn: 'Japanese Airy Collarbone Cut', price: 'RM 68', descZh: '发尾自然内扣与外翘随性切换，视觉减龄且倍显发量。', descEn: 'Textured collarbone-length cut for effortless daily styling.', img: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80' },
+        { id: 'w5', cat: 'perm', titleZh: '法式复古水波纹烫', titleEn: 'French Ripple Wave Perm', price: 'RM 278', descZh: '从耳侧延展的浪漫波纹弧度，营造满满氛围感。', descEn: 'Romantic defined waves adding volume and chic texture.', img: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80' },
+        { id: 'w6', cat: 'cut', titleZh: '男士韩系微分碎盖造型', titleEn: 'Men’s Korean Textured Crop', price: 'RM 55', descZh: '保留顶部纹理蓬松度，两侧干净利落，尽显绅士气质。', descEn: 'Clean side taper paired with textured top movement.', img: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80' }
+      ]
+    };
+
+    const I18N = {
+      zh: {
+        nav_about: '品牌故事',
+        nav_promos: '限时促销',
+        nav_services: '服务与价目',
+        nav_products: '沙龙护理品',
+        nav_portfolio: '客户作品',
+        nav_booking: '联系与预约',
+        btn_book_now: '立即预约',
+        hero_cta_wa: '立即 WhatsApp 预约',
+        hero_cta_work: '查看客户真实作品 →',
+        stat_hours_label: '每日营业时间',
+        stat_area_label: '新山旗舰门店',
+        about_kicker: 'BRAND STORY',
+        about_badge_craft: 'Bespoke Hair Artistry',
+        about_cta: '预约专属造型顾问 →',
+        promo_heading: '限时尊享促销活动',
+        promo_subheading: '点击直接锁定线上专属优惠，跳转 WhatsApp 确认预约',
+        services_heading: '专业服务与透明价目',
+        services_subheading: '所有项目均包含专业发质评估与造型建议，实际价格视发长与发量微调',
+        products_heading: '沙龙严选居家护发产品',
+        products_subheading: '延续沙龙级顺滑与锁色效果，支持到店选购或 WhatsApp 预留',
+        portfolio_heading: '客户真实造型作品集',
+        portfolio_subheading: '浏览往期顾客实拍效果，点击喜欢的发型即可一键预约同款',
+        contact_heading: '门店地址与营业资讯',
+        label_address: '门店地址',
+        btn_copy_addr: '复制地址',
+        label_phone: '预约热线 / WhatsApp',
+        label_hours: '营业时间',
+        form_title: '在线快速预约',
+        form_subtitle: '填写以下信息，系统将自动生成预约单并跳转至店长 WhatsApp 确认时段',
+        field_name: '您的称呼 *',
+        field_phone: '联系电话 *',
+        field_service: '预约服务项目 *',
+        field_date: '期望日期 *',
+        field_time: '期望时段 (11:00 AM - 8:00 PM)',
+        field_notes: '备注 / 心仪同款发型或促销',
+        btn_submit_wa: '发送预约至 WhatsApp',
+        footer_hours_title: '营业时间',
+        cat_all: '全部',
+        cat_cut: '剪发造型',
+        cat_color: '质感染发',
+        cat_perm: '日韩烫发',
+        cat_care: '头皮护理',
+        btn_select_service: '预约此项',
+        btn_inquire_prod: 'WhatsApp 咨询购买',
+        btn_book_look: '预约同款'
+      },
+      en: {
+        nav_about: 'Brand Story',
+        nav_promos: 'Promotions',
+        nav_services: 'Services & Prices',
+        nav_products: 'Hair Products',
+        nav_portfolio: 'Portfolio',
+        nav_booking: 'Contact & Book',
+        btn_book_now: 'Book Now',
+        hero_cta_wa: 'Book via WhatsApp',
+        hero_cta_work: 'Explore Client Works →',
+        stat_hours_label: 'Daily Opening Hours',
+        stat_area_label: 'Johor Bahru Flagship',
+        about_kicker: 'BRAND STORY',
+        about_badge_craft: 'Bespoke Hair Artistry',
+        about_cta: 'Book Stylist Consultation →',
+        promo_heading: 'Exclusive Promotions',
+        promo_subheading: 'Claim your online privilege and confirm your slot via WhatsApp',
+        services_heading: 'Services & Transparent Pricing',
+        services_subheading: 'Includes personalized consultation; final pricing may vary slightly by hair length',
+        products_heading: 'Salon Home Care Collection',
+        products_subheading: 'Maintain salon shine at home — available in-store or reserve via WhatsApp',
+        portfolio_heading: 'Real Client Portfolio',
+        portfolio_subheading: 'Browse our recent transformations and book your favorite look in one click',
+        contact_heading: 'Location & Studio Hours',
+        label_address: 'Studio Address',
+        btn_copy_addr: 'Copy Address',
+        label_phone: 'Hotline / WhatsApp',
+        label_hours: 'Opening Hours',
+        form_title: 'Quick Online Booking',
+        form_subtitle: 'Complete the form below to generate your booking message directly to WhatsApp',
+        field_name: 'Your Name *',
+        field_phone: 'Contact Number *',
+        field_service: 'Preferred Service *',
+        field_date: 'Preferred Date *',
+        field_time: 'Preferred Time (11:00 AM - 8:00 PM)',
+        field_notes: 'Notes / Desired Look or Promo',
+        btn_submit_wa: 'Send Booking via WhatsApp',
+        footer_hours_title: 'Opening Hours',
+        cat_all: 'All',
+        cat_cut: 'Haircut',
+        cat_color: 'Coloring',
+        cat_perm: 'Perm',
+        cat_care: 'Scalp & Care',
+        btn_select_service: 'Book This',
+        btn_inquire_prod: 'Order via WhatsApp',
+        btn_book_look: 'Book Look'
+      }
+    };
+
+    let currentLang = 'zh';
+    let currentServiceCat = 'all';
+    let currentPortfolioCat = 'all';
+    let appState = loadState();
+
+    function handleImageFallback(imgEl, label) {
+      if (imgEl.dataset.fallbackApplied) return;
+      imgEl.dataset.fallbackApplied = '1';
+      imgEl.src = `https://placehold.co/800x500/19191E/D4AF37?text=${encodeURIComponent(label || 'YS Hair Studio')}`;
+    }
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return {
+            brand: { ...DEFAULT_STATE.brand, ...(parsed.brand || {}) },
+            promos: Array.isArray(parsed.promos) && parsed.promos.length ? parsed.promos : DEFAULT_STATE.promos,
+            services: Array.isArray(parsed.services) && parsed.services.length ? parsed.services : DEFAULT_STATE.services,
+            products: Array.isArray(parsed.products) ? parsed.products : DEFAULT_STATE.products,
+            portfolio: Array.isArray(parsed.portfolio) ? parsed.portfolio : DEFAULT_STATE.portfolio
+          };
+        }
+      } catch (err) {
+        console.error('Failed to load saved state:', err);
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        showToast('存储空间已满，请使用较小图片');
+      }
+      renderAllFrontend();
+    }
+
+    function resetDefaultState() {
+      localStorage.removeItem(STORAGE_KEY);
+      appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      renderAllFrontend();
+      renderAdminDashboard();
+      showToast('已恢复出厂默认数据');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastBanner');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.getElementById('langBadgeZh').className = currentLang === 'zh'
+        ? 'px-2 py-0.5 rounded-full bg-gold text-obsidian'
+        : 'px-2 py-0.5 rounded-full text-neutral-300';
+      document.getElementById('langBadgeEn').className = currentLang === 'en'
+        ? 'px-2 py-0.5 rounded-full bg-gold text-obsidian'
+        : 'px-2 py-0.5 rounded-full text-neutral-300';
+      renderAllFrontend();
+    }
+
+    function renderAllFrontend() {
+      const t = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+
+      const b = appState.brand;
+      document.getElementById('heroTitleDisplay').textContent = currentLang === 'zh' ? b.heroTitleZh : b.heroTitleEn;
+      document.getElementById('heroSubtitleDisplay').textContent = currentLang === 'zh' ? b.heroSubZh : b.heroSubEn;
+      document.getElementById('brandStoryTitleDisplay').textContent = currentLang === 'zh' ? b.storyTitleZh : b.storyTitleEn;
+      document.getElementById('brandStoryBodyDisplay').textContent = currentLang === 'zh' ? b.storyBodyZh : b.storyBodyEn;
+
+      const storyImgEl = document.getElementById('brandStoryImgDisplay');
+      delete storyImgEl.dataset.fallbackApplied;
+      storyImgEl.src = b.storyImg || DEFAULT_STATE.brand.storyImg;
+
+      document.getElementById('heroLocationBadge').textContent = `Austin Crest, Johor Bahru · ${b.hours}`;
+      document.getElementById('heroHoursStat').textContent = b.hours;
+      document.getElementById('heroAddressCard').textContent = b.address;
+      document.getElementById('heroPhoneCard').textContent = b.phone;
+      document.getElementById('contactAddressText').textContent = b.address;
+      document.getElementById('contactPhoneLink').textContent = b.phone;
+      document.getElementById('contactPhoneLink').href = `tel:+${b.whatsapp}`;
+      document.getElementById('contactHoursText').textContent = currentLang === 'zh' ? `${b.hours} (每日营业)` : `${b.hours} (Open Daily)`;
+      document.getElementById('footerAddress').textContent = b.address;
+      document.getElementById('footerHours').textContent = b.hours;
+      document.getElementById('footerPhone').textContent = b.phone;
+      document.getElementById('submitWaLabel').textContent = `${t.btn_submit_wa} (${b.phone})`;
+      document.getElementById('floatingWaBtn').href = `https://wa.me/${b.whatsapp}`;
+      document.getElementById('googleMapsLink').href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.address)}`;
+
+      renderPromos();
+      renderServices();
+      renderProducts();
+      renderPortfolio();
+      populateBookingServiceSelect();
+    }
+
+    function renderPromos() {
+      const container = document.getElementById('promoGrid');
+      container.innerHTML = appState.promos.map(p => {
+        const title = currentLang === 'zh' ? p.titleZh : p.titleEn;
+        const badge = currentLang === 'zh' ? p.badgeZh : p.badgeEn;
+        const desc = currentLang === 'zh' ? p.descZh : p.descEn;
+        return `
+          <div class="gold-card rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-44 w-full overflow-hidden bg-surface">
+                <img src="${p.img || DEFAULT_STATE.promos[0].img}" alt="${title}" onerror="handleImageFallback(this, 'Promotion')" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold bg-black/75 text-gold-light border border-gold/35">
+                  ${badge}
+                </span>
+                <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold gold-gradient-bg text-obsidian shadow">
+                  ${p.priceTag}
+                </span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-serif text-xl font-bold text-white mb-2">${title}</h3>
+                <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">${desc}</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" onclick="quickSelectForBooking('${title.replace(/'/g, "\\'")}')" class="w-full py-2.5 rounded-xl border border-gold/40 text-xs font-semibold text-gold-light hover:bg-gold hover:text-obsidian transition">
+                ${I18N[currentLang].btn_book_now} →
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderServices() {
+      const t = I18N[currentLang];
+      const cats = [
+        { id: 'all', label: t.cat_all },
+        { id: 'cut', label: t.cat_cut },
+        { id: 'color', label: t.cat_color },
+        { id: 'perm', label: t.cat_perm },
+        { id: 'care', label: t.cat_care }
+      ];
+
+      document.getElementById('serviceTabs').innerHTML = cats.map(c => `
+        <button type="button" onclick="currentServiceCat='${c.id}'; renderServices();" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition ${currentServiceCat === c.id ? 'gold-gradient-bg text-obsidian' : 'bg-surface text-neutral-300 border border-neutral-800 hover:border-gold/40'}">
+          ${c.label}
+        </button>
+      `).join('');
+
+      const filtered = currentServiceCat === 'all'
+        ? appState.services
+        : appState.services.filter(s => s.cat === currentServiceCat);
+
+      document.getElementById('servicesGrid').innerHTML = filtered.map(s => {
+        const name = currentLang === 'zh' ? s.nameZh : s.nameEn;
+        const desc = currentLang === 'zh' ? s.descZh : s.descEn;
+        return `
+          <div class="gold-card rounded-2xl p-5 flex items-center justify-between gap-4">
+            <div class="space-y-1">
+              <h3 class="font-semibold text-base text-white">${name}</h3>
+              <p class="text-xs text-neutral-400">${desc || ''}</p>
+            </div>
+            <div class="text-right shrink-0">
+              <p class="font-serif text-lg font-bold text-gold-light">${s.price}</p>
+              <button type="button" onclick="quickSelectService('${name.replace(/'/g, "\\'")}')" class="mt-1.5 text-xs px-3 py-1 rounded-full bg-gold/15 text-gold-light border border-gold/30 hover:bg-gold hover:text-obsidian transition">
+                ${t.btn_select_service}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderProducts() {
+      const t = I18N[currentLang];
+      document.getElementById('productsGrid').innerHTML = appState.products.map(pr => {
+        const name = currentLang === 'zh' ? pr.nameZh : pr.nameEn;
+        const desc = currentLang === 'zh' ? pr.descZh : pr.descEn;
+        const waText = encodeURIComponent(`你好 YS Hair Style Studio，我想咨询购买产品：${name} (${pr.price})`);
+        return `
+          <div class="gold-card rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div>
+              <img src="${pr.img}" alt="${name}" onerror="handleImageFallback(this, 'Hair Care')" class="w-full h-48 object-cover" />
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3 class="font-semibold text-sm text-white">${name}</h3>
+                  <span class="font-bold text-sm text-gold-light shrink-0">${pr.price}</span>
+                </div>
+                <p class="text-xs text-neutral-400 leading-relaxed">${desc}</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/${appState.brand.whatsapp}?text=${waText}" target="_blank" rel="noopener" class="block w-full text-center py-2.5 rounded-xl border border-gold/35 text-xs font-semibold text-gold-light hover:bg-gold hover:text-obsidian transition">
+                ${t.btn_inquire_prod}
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderPortfolio() {
+      const t = I18N[currentLang];
+      const cats = [
+        { id: 'all', label: t.cat_all },
+        { id: 'color', label: t.cat_color },
+        { id: 'perm', label: t.cat_perm },
+        { id: 'cut', label: t.cat_cut }
+      ];
+
+      document.getElementById('portfolioFilters').innerHTML = cats.map(c => `
+        <button type="button" onclick="currentPortfolioCat='${c.id}'; renderPortfolio();" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition ${currentPortfolioCat === c.id ? 'gold-gradient-bg text-obsidian' : 'bg-surface text-neutral-300 border border-neutral-800 hover:border-gold/40'}">
+          ${c.label}
+        </button>
+      `).join('');
+
+      const filtered = currentPortfolioCat === 'all'
+        ? appState.portfolio
+        : appState.portfolio.filter(w => w.cat === currentPortfolioCat);
+
+      document.getElementById('portfolioGrid').innerHTML = filtered.map(w => {
+        const title = currentLang === 'zh' ? w.titleZh : w.titleEn;
+        const desc = currentLang === 'zh' ? w.descZh : w.descEn;
+        return `
+          <div class="gold-card rounded-2xl overflow-hidden group cursor-pointer" onclick="openWorkModal('${w.id}')">
+            <div class="relative overflow-hidden h-72">
+              <img src="${w.img}" alt="${title}" onerror="handleImageFallback(this, 'Client Work')" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent opacity-80"></div>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-black/75 text-gold-light text-xs font-bold border border-gold/30">${w.price}</span>
+            </div>
+            <div class="p-5 flex items-center justify-between gap-3">
+              <div>
+                <h3 class="font-serif text-lg font-bold text-white">${title}</h3>
+                <p class="text-xs text-neutral-400 line-clamp-1 mt-0.5">${desc}</p>
+              </div>
+              <span class="shrink-0 text-xs px-3 py-1.5 rounded-full bg-gold/15 text-gold-light border border-gold/30 group-hover:bg-gold group-hover:text-obsidian transition">
+                ${t.btn_book_look}
+              </span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function populateBookingServiceSelect() {
+      const sel = document.getElementById('bkService');
+      sel.innerHTML = appState.services.map(s => {
+        const label = currentLang === 'zh' ? `${s.nameZh} (${s.price})` : `${s.nameEn} (${s.price})`;
+        return `<option value="${label}">${label}</option>`;
+      }).join('');
+    }
+
+    function quickSelectService(serviceName) {
+      const sel = document.getElementById('bkService');
+      for (let i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value.includes(serviceName)) {
+          sel.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function quickSelectForBooking(noteText) {
+      document.getElementById('bkNotes').value = `意向活动/款式：${noteText}`;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openWorkModal(workId) {
+      const w = appState.portfolio.find(item => item.id === workId);
+      if (!w) return;
+      const title = currentLang === 'zh' ? w.titleZh : w.titleEn;
+      const modalImg = document.getElementById('modalWorkImg');
+      delete modalImg.dataset.fallbackApplied;
+      modalImg.src = w.img;
+      document.getElementById('modalWorkCat').textContent = w.cat.toUpperCase();
+      document.getElementById('modalWorkPrice').textContent = w.price;
+      document.getElementById('modalWorkTitle').textContent = title;
+      document.getElementById('modalWorkDesc').textContent = currentLang === 'zh' ? w.descZh : w.descEn;
+      document.getElementById('modalBookStyleBtn').onclick = () => {
+        closeWorkModal();
+        quickSelectForBooking(`${title} (${w.price})`);
+      };
+      document.getElementById('workModal').classList.remove('hidden');
+    }
+
+    function closeWorkModal() {
+      document.getElementById('workModal').classList.add('hidden');
+    }
+
+    function copyStudioAddress() {
+      const textArea = document.createElement('textarea');
+      textArea.value = appState.brand.address;
+      document.body.appendChild(textArea);
+      textArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textArea);
+      showToast(currentLang === 'zh' ? '门店地址已复制！' : 'Studio address copied!');
+    }
+
+    function submitWhatsAppBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('bkName').value.trim();
+      const phone = document.getElementById('bkPhone').value.trim();
+      const service = document.getElementById('bkService').value;
+      const date = document.getElementById('bkDate').value;
+      const time = document.getElementById('bkTime').value;
+      const notes = document.getElementById('bkNotes').value.trim();
+
+      const message = [
+        `您好 YS Hair Style Studio，我想预约美发服务：`,
+        `• 顾客称呼：${name}`,
+        `• 联系电话：${phone}`,
+        `• 预约项目：${service}`,
+        `• 期望日期：${date}`,
+        `• 期望时段：${time}`,
+        notes ? `• 备注需求：${notes}` : ''
+      ].filter(Boolean).join('\n');
+
+      window.open(`https://wa.me/${appState.brand.whatsapp}?text=${encodeURIComponent(message)}`, '_blank');
+    }
+
+    // ==================== ISOLATED ADMIN PORTAL ====================
+    function getAdminPassword() {
+      return localStorage.getItem(PWD_STORAGE_KEY) || 'ys8888';
+    }
+
+    function openAdminLoginModal() {
+      document.getElementById('adminPasswordInput').value = '';
+      document.getElementById('loginErrorMsg').classList.add('hidden');
+      document.getElementById('adminLoginModal').classList.remove('hidden');
+    }
+
+    function closeAdminLoginModal() {
+      document.getElementById('adminLoginModal').classList.add('hidden');
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const input = document.getElementById('adminPasswordInput').value;
+      if (input === getAdminPassword()) {
+        closeAdminLoginModal();
+        document.getElementById('frontendView').classList.add('hidden');
+        document.getElementById('adminDashboardView').classList.remove('hidden');
+        window.scrollTo(0, 0);
+        renderAdminDashboard();
+      } else {
+        document.getElementById('loginErrorMsg').classList.remove('hidden');
+      }
+    }
+
+    function exitAdminToFrontend() {
+      document.getElementById('adminDashboardView').classList.add('hidden');
+      document.getElementById('frontendView').classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`adminTab-${tabName}`).classList.remove('hidden');
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        btn.className = 'admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-neutral-300 hover:text-white';
+      });
+      document.getElementById(`tabBtn-${tabName}`).className = 'admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-gold text-obsidian';
+    }
+
+    function handleBrandImageUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        document.getElementById('editStoryImgUrl').value = ev.target.result;
+        const preview = document.getElementById('adminBrandPreviewImg');
+        delete preview.dataset.fallbackApplied;
+        preview.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handlePromoImageUpload(e, idx) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        appState.promos[idx].img = ev.target.result;
+        const preview = document.getElementById(`adminPromoPreview_${idx}`);
+        if (preview) {
+          delete preview.dataset.fallbackApplied;
+          preview.src = ev.target.result;
+        }
+        showToast(`促销 #${idx + 1} 图片已载入，点击保存即可生效`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderAdminDashboard() {
+      const b = appState.brand;
+      document.getElementById('editStoryImgUrl').value = b.storyImg || '';
+      const brandPreview = document.getElementById('adminBrandPreviewImg');
+      delete brandPreview.dataset.fallbackApplied;
+      brandPreview.src = b.storyImg || DEFAULT_STATE.brand.storyImg;
+
+      document.getElementById('editHeroTitleZh').value = b.heroTitleZh;
+      document.getElementById('editHeroSubZh').value = b.heroSubZh;
+      document.getElementById('editStoryTitleZh').value = b.storyTitleZh;
+      document.getElementById('editStoryBodyZh').value = b.storyBodyZh;
+
+      document.getElementById('editHeroTitleEn').value = b.heroTitleEn;
+      document.getElementById('editHeroSubEn').value = b.heroSubEn;
+      document.getElementById('editStoryTitleEn').value = b.storyTitleEn;
+      document.getElementById('editStoryBodyEn').value = b.storyBodyEn;
+
+      document.getElementById('editStoreAddress').value = b.address;
+      document.getElementById('editStorePhone').value = b.phone;
+      document.getElementById('editStoreWa').value = b.whatsapp;
+      document.getElementById('editStoreHours').value = b.hours;
+
+      document.getElementById('adminServicesTableBody').innerHTML = appState.services.map((s, idx) => `
+        <tr>
+          <td class="py-3 px-2 uppercase text-gold text-xs">${s.cat}</td>
+          <td class="py-3 px-2"><input type="text" value="${s.nameZh}" onchange="appState.services[${idx}].nameZh=this.value; saveState();" class="bg-obsidian border border-neutral-800 rounded px-2 py-1 text-xs w-full" /></td>
+          <td class="py-3 px-2"><input type="text" value="${s.nameEn}" onchange="appState.services[${idx}].nameEn=this.value; saveState();" class="bg-obsidian border border-neutral-800 rounded px-2 py-1 text-xs w-full" /></td>
+          <td class="py-3 px-2"><input type="text" value="${s.price}" onchange="appState.services[${idx}].price=this.value; saveState(); showToast('价格已更新');" class="bg-obsidian border border-gold/40 rounded px-2 py-1 text-xs text-gold-light font-bold w-28" /></td>
+          <td class="py-3 px-2 text-right">
+            <button type="button" onclick="appState.services.splice(${idx}, 1); saveState(); renderAdminDashboard();" class="text-xs text-red-400 hover:underline">删除</button>
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('adminProductsList').innerHTML = appState.products.map((pr, idx) => `
+        <div class="gold-card rounded-xl p-4 flex items-center justify-between gap-3">
+          <div>
+            <p class="font-semibold text-sm text-white">${pr.nameZh}</p>
+            <input type="text" value="${pr.price}" onchange="appState.products[${idx}].price=this.value; saveState(); showToast('产品价格已更新');" class="mt-1 bg-obsidian border border-gold/40 rounded px-2 py-1 text-xs text-gold-light w-24" />
+          </div>
+          <button type="button" onclick="appState.products.splice(${idx}, 1); saveState(); renderAdminDashboard();" class="text-xs text-red-400 hover:underline">下架</button>
+        </div>
+      `).join('');
+
+      document.getElementById('adminPortfolioList').innerHTML = appState.portfolio.map((w, idx) => `
+        <div class="gold-card rounded-xl overflow-hidden">
+          <img src="${w.img}" onerror="handleImageFallback(this, 'Work')" class="w-full h-40 object-cover" />
+          <div class="p-3 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-white">${w.titleZh}</p>
+              <p class="text-xs text-gold-light">${w.price}</p>
+            </div>
+            <button type="button" onclick="appState.portfolio.splice(${idx}, 1); saveState(); renderAdminDashboard();" class="text-xs text-red-400 hover:underline">删除</button>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('adminPromosEditor').innerHTML = appState.promos.map((p, idx) => `
+        <div class="bg-obsidian p-4 rounded-xl border border-neutral-800 space-y-2.5">
+          <p class="text-xs font-bold text-gold">促销 #${idx + 1}</p>
+          <img id="adminPromoPreview_${idx}" src="${p.img || DEFAULT_STATE.promos[0].img}" alt="Promo Preview" onerror="handleImageFallback(this, 'Promo')" class="w-full h-32 object-cover rounded-lg border border-neutral-800" />
+          <input type="file" accept="image/*" onchange="handlePromoImageUpload(event, ${idx})" class="w-full text-[11px] text-neutral-300 file:mr-2 file:py-1.5 file:px-2.5 file:rounded file:border-0 file:bg-gold file:text-obsidian file:font-semibold" />
+          <input id="promoTitleZh_${idx}" type="text" value="${p.titleZh}" class="w-full px-3 py-1.5 rounded bg-surface border border-neutral-700 text-xs text-white" />
+          <input id="promoTag_${idx}" type="text" value="${p.priceTag}" class="w-full px-3 py-1.5 rounded bg-surface border border-neutral-700 text-xs text-gold-light font-bold" />
+          <textarea id="promoDescZh_${idx}" rows="2" class="w-full px-3 py-1.5 rounded bg-surface border border-neutral-700 text-xs text-neutral-300">${p.descZh}</textarea>
+        </div>
+      `).join('');
+    }
+
+    function saveBrandSettings(e) {
+      e.preventDefault();
+      appState.brand.storyImg = document.getElementById('editStoryImgUrl').value.trim() || DEFAULT_STATE.brand.storyImg;
+      appState.brand.heroTitleZh = document.getElementById('editHeroTitleZh').value.trim();
+      appState.brand.heroSubZh = document.getElementById('editHeroSubZh').value.trim();
+      appState.brand.storyTitleZh = document.getElementById('editStoryTitleZh').value.trim();
+      appState.brand.storyBodyZh = document.getElementById('editStoryBodyZh').value.trim();
+
+      appState.brand.heroTitleEn = document.getElementById('editHeroTitleEn').value.trim();
+      appState.brand.heroSubEn = document.getElementById('editHeroSubEn').value.trim();
+      appState.brand.storyTitleEn = document.getElementById('editStoryTitleEn').value.trim();
+      appState.brand.storyBodyEn = document.getElementById('editStoryBodyEn').value.trim();
+
+      appState.brand.address = document.getElementById('editStoreAddress').value.trim();
+      appState.brand.phone = document.getElementById('editStorePhone').value.trim();
+      appState.brand.whatsapp = document.getElementById('editStoreWa').value.trim().replace(/\D/g, '') || '60165256432';
+      appState.brand.hours = document.getElementById('editStoreHours').value.trim();
+
+      saveState();
+      showToast('品牌故事、配图与门店信息已保存！');
+    }
+
+    function addNewService(e) {
+      e.preventDefault();
+      const descVal = document.getElementById('newSrvDescZh').value.trim();
+      appState.services.push({
+        id: 's_' + Date.now(),
+        cat: document.getElementById('newSrvCat').value,
+        nameZh: document.getElementById('newSrvNameZh').value.trim(),
+        nameEn: document.getElementById('newSrvNameEn').value.trim(),
+        price: document.getElementById('newSrvPrice').value.trim(),
+        descZh: descVal,
+        descEn: descVal
+      });
+      e.target.reset();
+      saveState();
+      renderAdminDashboard();
+      showToast('新服务项目已添加！');
+    }
+
+    function addNewProduct(e) {
+      e.preventDefault();
+      appState.products.push({
+        id: 'pr_' + Date.now(),
+        nameZh: document.getElementById('newProdNameZh').value.trim(),
+        nameEn: document.getElementById('newProdNameEn').value.trim(),
+        price: document.getElementById('newProdPrice').value.trim(),
+        descZh: document.getElementById('newProdDescZh').value.trim(),
+        descEn: document.getElementById('newProdDescEn').value.trim(),
+        img: document.getElementById('newProdImgUrl').value.trim() || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80'
+      });
+      e.target.reset();
+      saveState();
+      renderAdminDashboard();
+      showToast('新产品已上架！');
+    }
+
+    function addNewPortfolioWork(e) {
+      e.preventDefault();
+      const fileInput = document.getElementById('newWorkFile');
+      const file = fileInput.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        const descVal = document.getElementById('newWorkDescZh').value.trim();
+        appState.portfolio.unshift({
+          id: 'w_' + Date.now(),
+          cat: document.getElementById('newWorkCat').value,
+          titleZh: document.getElementById('newWorkTitleZh').value.trim(),
+          titleEn: document.getElementById('newWorkTitleEn').value.trim(),
+          price: document.getElementById('newWorkPrice').value.trim(),
+          descZh: descVal,
+          descEn: descVal,
+          img: ev.target.result
+        });
+        e.target.reset();
+        saveState();
+        renderAdminDashboard();
+        showToast('新客户作品已成功发布！');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function savePromosChanges() {
+      appState.promos.forEach((p, idx) => {
+        p.titleZh = document.getElementById(`promoTitleZh_${idx}`).value.trim();
+        p.priceTag = document.getElementById(`promoTag_${idx}`).value.trim();
+        p.descZh = document.getElementById(`promoDescZh_${idx}`).value.trim();
+      });
+      saveState();
+      showToast('促销活动与海报图片已保存！');
+    }
+
+    function changeAdminPassword(e) {
+      e.preventDefault();
+      const newPwd = document.getElementById('newAdminPwd').value.trim();
+      if (newPwd.length >= 4) {
+        localStorage.setItem(PWD_STORAGE_KEY, newPwd);
+        e.target.reset();
+        showToast('后台管理员密码已更新！');
+      }
+    }
+
+    // Initialize Application
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+    const todayStr = new Date().toISOString().split('T')[0];
+    document.getElementById('bkDate').min = todayStr;
+    document.getElementById('bkDate').value = todayStr;
+    renderAllFrontend();
+  </script>
+</body>
+</html>
+```
