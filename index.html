@@ -1150,6 +1150,21 @@
       showToast('后台密码已更新并同步');
     }
 
+    // Make the category state visible to inline onclick handlers.
+    // ES modules keep `let` variables private unless explicitly exposed.
+    Object.defineProperties(window, {
+      currentServiceCat: {
+        configurable: true,
+        get: () => currentServiceCat,
+        set: value => { currentServiceCat = value; }
+      },
+      currentPortfolioCat: {
+        configurable: true,
+        get: () => currentPortfolioCat,
+        set: value => { currentPortfolioCat = value; }
+      }
+    });
+
     Object.assign(window, {
       toggleLanguage, toggleMobileNav, closeMobileNav, updateBrandPreviewFromUrl,
       saveBrandSettings, addNewService, addNewProduct, addNewPortfolioWork, addNewPromo, savePromosChanges,
